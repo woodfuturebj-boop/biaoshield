@@ -1,0 +1,35 @@
+# 标盾安检台（BiaoShield）
+
+> 投标文件封标前纯本地防废标安检与元数据一键脱敏工具。100% 浏览器本机内存计算，标书文件绝不上传任何云端服务器（支持物理断网验证）。
+
+## 核心价值与明码标价
+- **免费验货**：免注册登录，拖入 Word（.docx）/ PDF（.pdf）/ Excel（.xlsx）3 秒出封标安全分、六大维度红绿灯统计，并免费展示前 2 处最致命真实废标隐患。
+- **单次全量解锁**：¥19.9 / 次（微信/支付宝扫码即时解锁：展开全量定位清单 + 一键生成彻底抹平底层暗雷的清白版 .docx/.pdf + 导出 Excel 核对清单）。
+- **30 天不限次畅用卡**：¥49.0 / 30 天（适合商务专员与标书代做团队）。
+
+## 六大确定性安检与脱敏能力（聊天框 AI 无法替代）
+1. **底层暗雷透视与一键无痕清白导出**：解析并清除 Word（core.xml / app.xml / custom.xml / comments.xml / 修订痕迹 w:ins & w:del / 隐藏文字 w:vanish / 内嵌 JPEG EXIF）与 PDF（Info 字典 / 隐藏 XMP 流）。
+2. **大小写金额与表格算术零误差复核**：纯整数「分」确定性运算，检出大写与小写差额、混写简体汉字、缺「整」字、全本前后总报价自相矛盾、分项表横向「单价×数量=合价」与纵向加总错误。
+3. **暗标零泄密 & 套模板张冠李戴抓鬼**：通扫正文、表格、全部分节页眉页脚与文本框，揪出暗标公司名/手机号/税号、旧招标编号、老甲方名称与 [此处填写]/XXX公司 模板占位符。
+4. **招标「★」星号一票否决条款提取与响应核对**：同时拖入招标文件与投标文件，抽出所有 ★/▲/否决投标红线条款并标红漏响应或负偏离风险。
+5. **双标书纯本地防雷同与串标指纹碰撞**：过滤法定通用套话后 3 秒计算重合率、标红高重合段落，并检测两份文件底层作者/建档公司指纹是否撞车。
+6. **证件有效期与旧年份落款自检**：比对开标日自动抓出过期营业执照/资质/授权书与旧年份落款。
+
+## 免费实用小工具与高频专项排查页面
+- /tools/rmb-uppercase — 投标报价人民币大小写双向实时校准器（100% 免费，严格按财政部87号令标准）
+- /guide/word-metadata-bid-disqualification — Word 作者与元数据清除防串标
+- /guide/pdf-metadata-clean-local — PDF 作者与 XMP 指纹脱敏
+- /guide/bid-amount-uppercase-check — 大小写金额不一致核对（财政部87号令）
+- /guide/bid-table-arithmetic-verify — 报价表横向乘法与纵向加总复核
+- /guide/blind-bid-company-name-leak — 暗标公司名、页眉页脚与作者排查
+- /guide/bid-star-clause-checklist — 招标★星号一票否决条款提取与核对
+- /guide/bid-revision-comments-clean — Word 修订痕迹与批注一键清除
+- /guide/bid-local-plagiarism-check — 双标书纯本地防雷同查重
+- /guide/bid-template-old-project-check — 套老标书残留旧项目名与串号抓鬼
+- /guide/bid-image-exif-metadata-risk — 标书图片 EXIF/GPS 无损剥离
+- /guide/bid-certificate-expiry-check — 证件有效期与旧落款日期自检
+- /guide/gov-procurement-87-disqualification — 政府采购87号令十大废标雷区
+- /guide/bid-check-offline-privacy — 机密标书纯本地拔网线离线自检方案
+- /guide/bid-hidden-text-check — Word 隐藏文字排查与清除
+- /guide/bid-header-footer-leak-check — 页眉页脚残留词与暗标检查
+- /guide/bid-pre-seal-final-checklist — 封标前最后 2 小时终极安检流程

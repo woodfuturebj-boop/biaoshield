@@ -1,0 +1,78 @@
+name: Deploy BiaoShield to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Prepare static export bundle
+        env:
+          BASE_PATH: /biaoshield
+        run: |
+          rm -rf src/app/api
+          # 将 CSS 中自托管字体与 favicon 绝对路径适配到 GitHub Pages 子路径
+          sed -i 's|url("/fonts/|url("/biaoshield/fonts/|g' src/app/globals.css
+          sed -i 's|icon: "/favicon.svg"|icon: "/biaoshield/favicon.svg"|g' src/app/layout.tsx
+          # 静态导出模式下为 sitemap/robots 补全 force-static
+          node -e '
+            const fs = require("fs");
+            for (const f of ["src/app/sitemap.ts", "src/app/robots.ts"]) {
+              const s = fs.readFileSync(f, "utf8");
+              if (!s.includes("force-static")) {
+                fs.writeFileSync(f, "export const dynamic = \"force-static\";\n" + s);
+              }
+            }
+          '
+
+      - name: Build static site
+        env:
+          STATIC_EXPORT: "1"
+          NEXT_PUBLIC_BASE_PATH: /biaoshield
+          NEXT_PUBLIC_SITE_URL: https://woodfuturebj-boop.github.io/biaoshield
+          NEXT_PUBLIC_PAYMENT_PROVIDER: ${{ vars.NEXT_PUBLIC_PAYMENT_PROVIDER || 'demo' }}
+          NEXT_PUBLIC_AFDIAN_SINGLE_URL: ${{ vars.NEXT_PUBLIC_AFDIAN_SINGLE_URL || 'https://afdian.com/' }}
+          NEXT_PUBLIC_AFDIAN_MONTH_URL: ${{ vars.NEXT_PUBLIC_AFDIAN_MONTH_URL || 'https://afdian.com/' }}
+        run: npm run build
+
+      - name: Add .nojekyll for GitHub Pages
+        run: touch out/.nojekyll
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./out
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

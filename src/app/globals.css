@@ -1,0 +1,272 @@
+@import "tailwindcss";
+
+/* 自托管衬线展示字体与等宽数据字体（100% 离线可用，零外部 CDN 依赖） */
+@font-face {
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/newsreader-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2212;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2212;
+}
+
+:root {
+  /* 精密法务审计案卷 · 宣纸炭墨与朱砂验讫印体系 */
+  --paper: #f4f2ec;
+  --sheet: #fdfcf9;
+  --tint: #eae6dc;
+  --rule: #d8d2c5;
+  --rule-strong: #171614;
+
+  --ink: #171614;
+  --ink-2: #524e46;
+  --ink-3: #767166;
+
+  --seal: #b42318;
+  --seal-soft: #fbf1ef;
+  --seal-border: #e5b8b4;
+
+  --jade: #125842;
+  --jade-soft: #edf5f1;
+  --jade-border: #b3d4c7;
+
+  --amber: #8f560e;
+  --amber-soft: #faf4e8;
+  --amber-border: #e2cca2;
+
+  --font-serif: "Newsreader", "Songti SC", "Noto Serif SC", "STSong",
+    "Source Han Serif SC", "SimSun", Georgia, serif;
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas,
+    monospace;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  caret-color: var(--seal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 浏览器原生表面全定制：选区、滚动条、键盘焦点环、下划线 */
+::selection {
+  background-color: var(--ink);
+  color: var(--paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7c0b2;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9c9586;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.font-data {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 传统双线精刻鉴证方印 */
+.seal-stamp {
+  border: 1.5px solid currentColor;
+  padding: 2px;
+  display: inline-flex;
+}
+
+.seal-stamp-inner {
+  border: 1px solid currentColor;
+  padding: 2px 8px;
+  font-family: var(--font-serif);
+  letter-spacing: 0.14em;
+  line-height: 1.2;
+}
+
+/* 建筑级克制按钮阻尼微交互 */
+.btn-ink {
+  background-color: var(--ink);
+  color: var(--paper);
+  border: 1px solid var(--ink);
+  transition: transform 180ms var(--ease-out-expo),
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.btn-ink:hover:not(:disabled) {
+  background-color: #2b2925;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(23, 22, 20, 0.14);
+}
+
+.btn-ink:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  transition: transform 180ms var(--ease-out-expo),
+    background-color 180ms ease;
+}
+
+.btn-outline:hover:not(:disabled) {
+  background-color: var(--tint);
+  transform: translateY(-1px);
+}
+
+.btn-outline:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-seal {
+  background-color: var(--seal);
+  color: #fdfcf9;
+  border: 1px solid var(--seal);
+  transition: transform 180ms var(--ease-out-expo),
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.btn-seal:hover:not(:disabled) {
+  background-color: #961c13;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(180, 35, 24, 0.22);
+}
+
+.btn-seal:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* 纸面链接下划线精密绘制 */
+.link-editorial {
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  transition: text-decoration-color 180ms ease, color 180ms ease;
+}
+
+.link-editorial:hover {
+  text-decoration-color: var(--ink);
+  color: var(--ink);
+}
+
+/* 克制首屏一次性入场（初始已可见，仅做 6px 轻微落位，绝不隐藏首屏内容） */
+@keyframes settleIn {
+  from {
+    transform: translateY(6px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.hero-settle {
+  animation: settleIn 480ms var(--ease-out-expo) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-settle {
+    animation: none;
+  }
+  .btn-ink:hover,
+  .btn-outline:hover,
+  .btn-seal:hover {
+    transform: none;
+  }
+}
+
+/* 精密案卷四角刻度装饰线 */
+.folio-frame {
+  position: relative;
+  background-color: var(--sheet);
+  border: 1px solid var(--rule-strong);
+}
+
+.folio-frame::before,
+.folio-frame::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  width: 9px;
+  height: 9px;
+  border-color: var(--seal);
+  border-style: solid;
+}
+
+.folio-frame::before {
+  top: -1px;
+  left: -1px;
+  border-width: 2px 0 0 2px;
+}
+
+.folio-frame::after {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 2px 2px 0;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

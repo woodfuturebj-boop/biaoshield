@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.secrets/
+.impeccable/
+.taste-skill/
+tsconfig.tsbuildinfo
+bun.lock
+.DS_Store
+*.log
+
+
