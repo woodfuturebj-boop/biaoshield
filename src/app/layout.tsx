@@ -126,7 +126,17 @@ export default function RootLayout({
 
             <div className="font-data mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[#2d2b27] pt-6 text-[11px] text-[#8a8478]">
               <span>© {new Date().getFullYear()} 标盾安检台（BIAOSHIELD）</span>
-              <span>纯本机离线运行 · 明码标价 ¥19.9 / 次 · 零上传不泄密</span>
+              <div className="flex flex-wrap items-center gap-4">
+                <a
+                  href="https://ifdian.net/a/biaoshield"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#c8c3b8] underline underline-offset-4 hover:text-white"
+                >
+                  官方爱发电主页
+                </a>
+                <span>纯本机离线运行 · 明码标价 ¥19.9 / 次 · 零上传不泄密</span>
+              </div>
             </div>
           </div>
         </footer>
