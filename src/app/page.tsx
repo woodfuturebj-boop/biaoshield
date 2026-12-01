@@ -281,7 +281,7 @@ export default function HomePage() {
                 高频废标排查实战目录
               </h2>
               <p className="mt-1.5 text-[14px] text-[var(--ink-2)]">
-                针对电子清标、暗标评审、报价算术复核与星号条款整理的 16 篇专项实操方案
+                针对电子清标、暗标评审、报价算术复核与星号条款整理的 {BID_GUIDES.length} 篇专项实操方案
               </p>
             </div>
             <Link

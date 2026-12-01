@@ -83,6 +83,12 @@ export function TopNav() {
             免费大写校准
           </Link>
           <Link
+            href="/tools/87-price-fix-simulator"
+            className="hidden py-1 transition-colors hover:text-[var(--ink)] xl:inline"
+          >
+            87号令修正推演
+          </Link>
+          <Link
             href="/guides"
             className="py-1 transition-colors hover:text-[var(--ink)]"
           >

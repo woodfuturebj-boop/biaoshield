@@ -1,35 +1,49 @@
 # 标盾安检台（BiaoShield）
 
-> 投标文件封标前纯本地防废标安检与元数据一键脱敏工具。100% 浏览器本机内存计算，标书文件绝不上传任何云端服务器（支持物理断网验证）。
+> 投标文件封标前纯本地防废标安检与元数据一键脱敏工具。100% 浏览器本机内存计算，标书文件绝不上传任何云端服务器（支持物理拔掉网线断网验证）。
+> 官方在线工作台：https://woodfuturebj-boop.github.io/biaoshield/
+> 开源透明仓库：https://github.com/woodfuturebj-boop/biaoshield
 
 ## 核心价值与明码标价
 - **免费验货**：免注册登录，拖入 Word（.docx）/ PDF（.pdf）/ Excel（.xlsx）3 秒出封标安全分、六大维度红绿灯统计，并免费展示前 2 处最致命真实废标隐患。
-- **单次全量解锁**：¥19.9 / 次（微信/支付宝扫码即时解锁：展开全量定位清单 + 一键生成彻底抹平底层暗雷的清白版 .docx/.pdf + 导出 Excel 核对清单）。
-- **30 天不限次畅用卡**：¥49.0 / 30 天（适合商务专员与标书代做团队）。
+- **单次全量解锁**：¥19.9 / 次（扫码即时解锁：展开全量定位清单 + 一键生成彻底抹平底层暗雷的清白版 .docx/.pdf + 导出 Excel 核对清单）。
+- **30 天不限次畅用卡**：¥49.0 / 30 天（适合商务专员、工程预算员与标书代做团队）。
 
-## 六大确定性安检与脱敏能力（聊天框 AI 无法替代）
-1. **底层暗雷透视与一键无痕清白导出**：解析并清除 Word（core.xml / app.xml / custom.xml / comments.xml / 修订痕迹 w:ins & w:del / 隐藏文字 w:vanish / 内嵌 JPEG EXIF）与 PDF（Info 字典 / 隐藏 XMP 流）。
-2. **大小写金额与表格算术零误差复核**：纯整数「分」确定性运算，检出大写与小写差额、混写简体汉字、缺「整」字、全本前后总报价自相矛盾、分项表横向「单价×数量=合价」与纵向加总错误。
+## 六大确定性安检与脱敏能力（大语言模型聊天框无法替代）
+1. **底层暗雷透视与一键无痕清白导出**：解析并无损清除 Word（docProps/core.xml、app.xml、custom.xml、comments.xml、修订痕迹 w:ins/w:del、隐藏文字 w:vanish、底层 .rels 外链与内嵌 JPEG EXIF）与 PDF（Info 字典、隐藏 /Metadata XMP 流、空白页、异形尺寸页）。
+2. **大小写金额与表格算术零误差复核**：纯整数「分」确定性运算，检出大写与小写差额、混写简体汉字、缺「整」字、全本前后总报价自相矛盾、分项表横向「单价×数量=合价」（含万元表头识别）与纵向加总错误。
 3. **暗标零泄密 & 套模板张冠李戴抓鬼**：通扫正文、表格、全部分节页眉页脚与文本框，揪出暗标公司名/手机号/税号、旧招标编号、老甲方名称与 [此处填写]/XXX公司 模板占位符。
 4. **招标「★」星号一票否决条款提取与响应核对**：同时拖入招标文件与投标文件，抽出所有 ★/▲/否决投标红线条款并标红漏响应或负偏离风险。
 5. **双标书纯本地防雷同与串标指纹碰撞**：过滤法定通用套话后 3 秒计算重合率、标红高重合段落，并检测两份文件底层作者/建档公司指纹是否撞车。
-6. **证件有效期与旧年份落款自检**：比对开标日自动抓出过期营业执照/资质/授权书与旧年份落款。
+6. **证件有效期与旧年份落款自检**：比对开标日自动抓出过期营业执照/资质/授权书、旧年份落款与空白「年 月 日」。
 
-## 免费实用小工具与高频专项排查页面
-- /tools/rmb-uppercase — 投标报价人民币大小写双向实时校准器（100% 免费，严格按财政部87号令标准）
-- /guide/word-metadata-bid-disqualification — Word 作者与元数据清除防串标
-- /guide/pdf-metadata-clean-local — PDF 作者与 XMP 指纹脱敏
-- /guide/bid-amount-uppercase-check — 大小写金额不一致核对（财政部87号令）
-- /guide/bid-table-arithmetic-verify — 报价表横向乘法与纵向加总复核
-- /guide/blind-bid-company-name-leak — 暗标公司名、页眉页脚与作者排查
-- /guide/bid-star-clause-checklist — 招标★星号一票否决条款提取与核对
-- /guide/bid-revision-comments-clean — Word 修订痕迹与批注一键清除
-- /guide/bid-local-plagiarism-check — 双标书纯本地防雷同查重
-- /guide/bid-template-old-project-check — 套老标书残留旧项目名与串号抓鬼
-- /guide/bid-image-exif-metadata-risk — 标书图片 EXIF/GPS 无损剥离
-- /guide/bid-certificate-expiry-check — 证件有效期与旧落款日期自检
-- /guide/gov-procurement-87-disqualification — 政府采购87号令十大废标雷区
-- /guide/bid-check-offline-privacy — 机密标书纯本地拔网线离线自检方案
-- /guide/bid-hidden-text-check — Word 隐藏文字排查与清除
-- /guide/bid-header-footer-leak-check — 页眉页脚残留词与暗标检查
-- /guide/bid-pre-seal-final-checklist — 封标前最后 2 小时终极安检流程
+## 100% 免费在线招投标实用工具（免登录零广告）
+- [投标报价人民币大小写双向实时校准器](https://woodfuturebj-boop.github.io/biaoshield/tools/rmb-uppercase/)：严格遵循财政部87号令标准，支持数字转大写及已填大小写双向捉错。
+- [财政部87号令第59条报价算术修正与废标红线模拟器](https://woodfuturebj-boop.github.io/biaoshield/tools/87-price-fix-simulator/)：自动模拟唱标表与投标函不一致、大小写不一致、单价×数量≠合价及单价小数点明显错位时的法定修正价与超限废标后果。
+
+## 24 篇高频废标雷区排查指南（每页均内置本机离线快速安检台）
+- [全部 24 篇防废标手册总目录](https://woodfuturebj-boop.github.io/biaoshield/guides/)
+- [Word 作者与元数据清除防串标](https://woodfuturebj-boop.github.io/biaoshield/guide/word-metadata-bid-disqualification/)
+- [PDF 作者与 XMP 指纹纯本地脱敏](https://woodfuturebj-boop.github.io/biaoshield/guide/pdf-metadata-clean-local/)
+- [投标报价大小写金额不一致自动核对](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-amount-uppercase-check/)
+- [分项报价表横向乘法与纵向加总复核](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-table-arithmetic-verify/)
+- [暗标公司名、页眉页脚与隐藏作者排查](https://woodfuturebj-boop.github.io/biaoshield/guide/blind-bid-company-name-leak/)
+- [招标★星号一票否决条款提取与核对](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-star-clause-checklist/)
+- [Word 修订痕迹与内部批注一键清除](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-revision-comments-clean/)
+- [双标书纯本地防雷同查重与指纹比对](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-local-plagiarism-check/)
+- [套老标书残留旧项目名与串号抓鬼](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-template-old-project-check/)
+- [标书图片 EXIF/GPS 拍摄指纹无损剥离](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-image-exif-metadata-risk/)
+- [证件有效期与旧年份落款日期自检](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-certificate-expiry-check/)
+- [政府采购87号令十大废标雷区排查](https://woodfuturebj-boop.github.io/biaoshield/guide/gov-procurement-87-disqualification/)
+- [机密标书纯本地拔网线离线自检方案](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-check-offline-privacy/)
+- [Word 隐藏文字排查与清除](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-hidden-text-check/)
+- [页眉页脚残留词与分节暗标检查](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-header-footer-leak-check/)
+- [封标前最后 2 小时终极安检流程](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-pre-seal-final-checklist/)
+- [开标一览表与投标函报价不一致修正自检](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-summary-sheet-mismatch/)
+- [电子清标疑似串标底层文档指纹排查](https://woodfuturebj-boop.github.io/biaoshield/guide/electronic-bid-clear-serial-warning/)
+- [WPS 导出 PDF 隐藏个人昵称与作者清除](https://woodfuturebj-boop.github.io/biaoshield/guide/wps-export-pdf-hidden-author-leak/)
+- [外部顾问或代写交稿标书全量洗痕验收](https://woodfuturebj-boop.github.io/biaoshield/guide/external-consultant-bid-clean/)
+- [PDF 空白页、异形尺寸页与纯扫描件风险排查](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-blank-page-scanned-pdf-risk/)
+- [单价×数量误差与万元单位看错自救排查](https://woodfuturebj-boop.github.io/biaoshield/guide/bid-unit-price-decimal-error-87/)
+- [授权委托书与联合体协议日期倒挂及空白年月日排查](https://woodfuturebj-boop.github.io/biaoshield/guide/joint-venture-power-of-attorney-date/)
+- [技术暗标隐藏超链接与企业邮箱穿透排查](https://woodfuturebj-boop.github.io/biaoshield/guide/word-hyperlink-email-blind-bid-leak/)

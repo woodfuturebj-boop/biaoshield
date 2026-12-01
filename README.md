@@ -2,7 +2,9 @@
 
 > **在线直达（免安装 · 免注册 · 100% 浏览器本机离线运算 · 文件零上传）**：  
 > 👉 **https://woodfuturebj-boop.github.io/biaoshield/**  
-> 免费投标报价人民币大小写双向校准器：https://woodfuturebj-boop.github.io/biaoshield/tools/rmb-uppercase/  
+> 免费工具 ① 投标报价人民币大小写双向校准器：https://woodfuturebj-boop.github.io/biaoshield/tools/rmb-uppercase/  
+> 免费工具 ② 财政部87号令第59条报价算术修正与废标红线模拟器：https://woodfuturebj-boop.github.io/biaoshield/tools/87-price-fix-simulator/  
+> 24 篇高频废标暗雷排查手册总目录：https://woodfuturebj-boop.github.io/biaoshield/guides/  
 > 官方爱发电主页（解锁码获取与支持）：https://ifdian.net/a/biaoshield
 
 [![纯本地零上传](https://img.shields.io/badge/数据安全-100%25本机离线零上传-125842)](#为什么敢保证绝不泄密)

@@ -15,19 +15,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/tools/rmb-uppercase`,
+      url: `${baseUrl}/tools/rmb-uppercase/`,
       lastModified: now,
       changeFrequency: "weekly",
       priority: 0.95,
     },
     {
-      url: `${baseUrl}/guides`,
+      url: `${baseUrl}/tools/87-price-fix-simulator/`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.95,
+    },
+    {
+      url: `${baseUrl}/guides/`,
       lastModified: now,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     ...BID_GUIDES.map((guide) => ({
-      url: `${baseUrl}/guide/${guide.slug}`,
+      url: `${baseUrl}/guide/${guide.slug}/`,
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.85,

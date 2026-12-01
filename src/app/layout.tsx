@@ -105,10 +105,18 @@ export default function RootLayout({
                   </li>
                   <li>
                     <Link
+                      href="/tools/87-price-fix-simulator"
+                      className="transition-colors hover:text-white hover:underline"
+                    >
+                      87号令报价算术修正与废标模拟器（免费）
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
                       href="/guides"
                       className="text-[#f0c784] transition-colors hover:text-white"
                     >
-                      查阅全部 16 篇防废标实战手册 →
+                      查阅全部 24 篇防废标实战手册 →
                     </Link>
                   </li>
                 </ul>

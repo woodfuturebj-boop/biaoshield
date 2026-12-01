@@ -1,5 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
+import Link from "next/link";
 import { RmbCalibrationClient } from "@/components/RmbCalibrationClient";
 
 export const metadata: Metadata = {
@@ -32,7 +33,19 @@ export default function RmbUppercaseToolPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <header className="border-b border-[var(--rule-strong)] pb-7">
-        <h1 className="font-display text-[32px] leading-[1.2] font-medium tracking-[-0.025em] text-[var(--ink)] sm:text-[40px]">
+        <div className="flex flex-wrap items-center gap-3 text-[12px] text-[var(--ink-3)]">
+          <span className="font-data font-bold text-[var(--jade)] uppercase">
+            100% FREE TOOL
+          </span>
+          <span>/</span>
+          <Link
+            href="/tools/87-price-fix-simulator"
+            className="underline underline-offset-4 hover:text-[var(--seal)]"
+          >
+            切换至：87号令报价算术修正与废标红线模拟器 →
+          </Link>
+        </div>
+        <h1 className="font-display mt-3 text-[32px] leading-[1.2] font-medium tracking-[-0.025em] text-[var(--ink)] sm:text-[40px]">
           投标报价人民币大小写双向实时校准器
         </h1>
         <p className="mt-3 max-w-[64ch] text-[15px] leading-relaxed text-[var(--ink-2)]">

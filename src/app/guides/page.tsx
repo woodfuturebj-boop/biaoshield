@@ -5,9 +5,9 @@ import { ArrowRight } from "lucide-react";
 import { BID_GUIDES } from "@/data/guides";
 
 export const metadata: Metadata = {
-  title: "标书防废标实战手册与专项排查指南（全16篇）",
+  title: "标书防废标实战手册与专项排查指南（全24篇）",
   description:
-    "汇总政府采购87号令与工程电子清标最常见的16类废标雷区：Word/PDF作者与EXIF元数据脱敏、大小写金额与表格算术核对、暗标公司名排查、★星号条款响应与本地防雷同查重。",
+    "汇总政府采购87号令与工程电子清标最常见的24类废标雷区：Word/PDF作者与EXIF元数据脱敏、大小写金额与表格算术核对、暗标公司名排查、★星号条款响应与本地防雷同查重。",
 };
 
 export default function GuidesIndexPage() {
@@ -16,7 +16,7 @@ export default function GuidesIndexPage() {
       <div className="flex flex-wrap items-end justify-between gap-6 border-b border-[var(--rule-strong)] pb-8">
         <div className="max-w-2xl">
           <h1 className="font-display text-[34px] leading-[1.18] font-medium tracking-[-0.025em] text-[var(--ink)] sm:text-[42px]">
-            标书封标前 16 大废标暗雷排查手册
+            标书封标前 {BID_GUIDES.length} 大废标暗雷排查手册
           </h1>
           <p className="mt-3 text-[15px] leading-relaxed text-[var(--ink-2)]">
             每一篇均围绕电子清标、暗标评审与商务报价的真实废标硬伤整理，直通「标盾安检台」纯本机零上传检测与 19.9 元一键脱敏导出。

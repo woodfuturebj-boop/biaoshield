@@ -68,7 +68,7 @@ export default async function GuideDetailPage({
         className="link-editorial inline-flex items-center gap-1.5 text-[12px] font-medium text-[var(--ink-2)]"
       >
         <ArrowLeft className="h-3.5 w-3.5" />
-        <span>返回全部 16 篇防废标手册</span>
+        <span>返回全部 {BID_GUIDES.length} 篇防废标手册</span>
       </Link>
 
       <header className="mt-6 border-b border-[var(--rule-strong)] pb-7">
